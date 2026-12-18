@@ -209,6 +209,8 @@ exclude:
   - docs
   - tools
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
   - LICENSE
   - "*.config.js"
   - package*.json
